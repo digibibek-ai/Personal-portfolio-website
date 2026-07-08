@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Abstract AI digital network background">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fdff"/>
+      <stop offset="0.45" stop-color="#e8f7ff"/>
+      <stop offset="1" stop-color="#c8efff"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="74%" cy="30%" r="44%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="0.48" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="18%" cy="82%" r="38%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#glowA)"/>
+  <rect width="1920" height="1080" fill="url(#glowB)"/>
+
+  <g opacity="0.65" filter="url(#blur)">
+    <circle cx="1440" cy="230" r="160" fill="#7dd3fc"/>
+    <circle cx="1570" cy="520" r="110" fill="#bae6fd"/>
+    <circle cx="360" cy="860" r="135" fill="#67e8f9"/>
+  </g>
+
+  <g fill="none" stroke="#0284c7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1060 205 C1210 185 1325 240 1440 345 C1534 431 1644 468 1795 426" stroke-width="3" stroke-opacity="0.34"/>
+    <path d="M960 440 C1110 315 1310 333 1455 470 C1544 555 1658 612 1810 585" stroke-width="2.5" stroke-opacity="0.28"/>
+    <path d="M830 690 C1025 585 1185 610 1312 740 C1410 842 1538 890 1745 804" stroke-width="2.5" stroke-opacity="0.24"/>
+    <path d="M145 765 C310 650 474 632 620 724 C760 812 876 805 1010 720" stroke-width="2.5" stroke-opacity="0.22"/>
+    <path d="M168 375 C350 305 511 330 632 450 C742 558 865 577 1012 514" stroke-width="2" stroke-opacity="0.2"/>
+  </g>
+
+  <g fill="#ffffff" stroke="#0ea5e9" stroke-width="2">
+    <circle cx="1060" cy="205" r="11"/>
+    <circle cx="1218" cy="202" r="8"/>
+    <circle cx="1440" cy="345" r="13"/>
+    <circle cx="1626" cy="449" r="9"/>
+    <circle cx="1795" cy="426" r="7"/>
+    <circle cx="960" cy="440" r="10"/>
+    <circle cx="1240" cy="360" r="8"/>
+    <circle cx="1455" cy="470" r="12"/>
+    <circle cx="1810" cy="585" r="8"/>
+    <circle cx="830" cy="690" r="9"/>
+    <circle cx="1312" cy="740" r="12"/>
+    <circle cx="1745" cy="804" r="8"/>
+    <circle cx="145" cy="765" r="8"/>
+    <circle cx="620" cy="724" r="11"/>
+    <circle cx="1010" cy="720" r="8"/>
+    <circle cx="168" cy="375" r="7"/>
+    <circle cx="632" cy="450" r="10"/>
+    <circle cx="1012" cy="514" r="8"/>
+  </g>
+
+  <g opacity="0.52">
+    <path d="M1375 180 h188 a42 42 0 0 1 42 42 v92" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <path d="M1508 790 h-206 a40 40 0 0 1-40-40 v-84" fill="none" stroke="#0ea5e9" stroke-width="2"/>
+    <path d="M430 206 h246 a44 44 0 0 1 44 44 v120" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <path d="M262 904 h270 a46 46 0 0 0 46-46 v-96" fill="none" stroke="#0ea5e9" stroke-width="2"/>
+  </g>
+
+  <g opacity="0.55" fill="#0369a1">
+    <text x="1180" y="264" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">AI</text>
+    <text x="1510" y="548" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">DATA</text>
+    <text x="500" y="682" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">SEO</text>
+    <text x="690" y="426" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">AUTO</text>
+  </g>
+</svg>

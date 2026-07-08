@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #071833;
+  background: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.94)),
+    url("/images/ai-digital-background.svg") top center / 100% auto no-repeat,
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 34rem),
+    radial-gradient(circle at 80% 8%, rgba(16, 185, 129, 0.08), transparent 28rem),
+    #ffffff;
+}
+
+.hero-ai-bg {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.86) 44%, rgba(255, 255, 255, 0.64) 100%),
+    url("/images/ai-digital-background.svg");
+  background-position: center;
+  background-size: cover;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto max-w-7xl px-5 lg:px-8;
+  }
+
+  .section-pad {
+    @apply py-16 md:py-24;
+  }
+
+  .card {
+    @apply rounded-[1.5rem] border border-sky-100 bg-white/80 p-6 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:border-sky-200 hover:shadow-glow;
+  }
+
+  .form-field {
+    @apply min-h-12 w-full rounded-2xl border border-sky-100 bg-white px-4 text-sm font-medium text-navy outline-none transition placeholder:text-slate-400 focus:border-sky-400 focus:ring-4 focus:ring-sky-100;
+  }
+}
