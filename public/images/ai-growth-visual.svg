@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-label="AI digital marketing growth dashboard illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03111f"/>
+      <stop offset="0.5" stop-color="#082f5f"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#38bdf8" stroke-opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1000" rx="70" fill="url(#bg)"/>
+  <rect width="1200" height="1000" rx="70" fill="url(#grid)"/>
+  <circle cx="900" cy="210" r="240" fill="#0284c7" opacity=".22" filter="url(#glow)"/>
+  <circle cx="270" cy="780" r="220" fill="#06b6d4" opacity=".15" filter="url(#glow)"/>
+
+  <g opacity=".8" stroke="#38bdf8" stroke-width="3" fill="none">
+    <path d="M166 308c136-94 275-98 414-12s278 82 420-22"/>
+    <path d="M150 666c170-82 326-74 468 24s290 96 452-6"/>
+    <path d="M220 486h760"/>
+  </g>
+  <g fill="#e0f2fe" stroke="#38bdf8" stroke-width="4" filter="url(#glow)">
+    <circle cx="166" cy="308" r="13"/>
+    <circle cx="426" cy="258" r="16"/>
+    <circle cx="650" cy="340" r="12"/>
+    <circle cx="1000" cy="274" r="15"/>
+    <circle cx="220" cy="486" r="11"/>
+    <circle cx="604" cy="486" r="16"/>
+    <circle cx="980" cy="486" r="11"/>
+    <circle cx="150" cy="666" r="14"/>
+    <circle cx="618" cy="690" r="12"/>
+    <circle cx="1070" cy="684" r="16"/>
+  </g>
+
+  <g transform="translate(330 170)">
+    <rect width="540" height="610" rx="42" fill="#07182e" stroke="#38bdf8" stroke-opacity=".7" stroke-width="4"/>
+    <rect x="34" y="34" width="472" height="94" rx="28" fill="#0b2445" stroke="#38bdf8" stroke-opacity=".36"/>
+    <text x="68" y="92" fill="#e0f2fe" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">AI LEAD ENGINE</text>
+    <g transform="translate(70 178)">
+      <circle cx="200" cy="160" r="135" fill="#0b2445" stroke="url(#cyan)" stroke-width="8"/>
+      <circle cx="200" cy="160" r="74" fill="#020617" stroke="#38bdf8" stroke-opacity=".8" stroke-width="4"/>
+      <path d="M154 162c22-60 72-60 94 0M146 195c42 34 84 34 126 0" stroke="url(#cyan)" stroke-width="14" fill="none" stroke-linecap="round"/>
+      <circle cx="154" cy="132" r="13" fill="#67e8f9"/>
+      <circle cx="246" cy="132" r="13" fill="#67e8f9"/>
+      <path d="M200 25v56M89 94l48 38M311 94l-48 38M70 224l60-20M330 224l-60-20M126 324l34-54M274 324l-34-54" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(52 465)">
+      <rect width="132" height="72" rx="22" fill="#0f355f" stroke="#38bdf8" stroke-opacity=".45"/>
+      <rect x="156" width="132" height="72" rx="22" fill="#0f355f" stroke="#38bdf8" stroke-opacity=".45"/>
+      <rect x="312" width="132" height="72" rx="22" fill="#0f355f" stroke="#38bdf8" stroke-opacity=".45"/>
+      <text x="36" y="46" fill="#67e8f9" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800">BRAND</text>
+      <text x="196" y="46" fill="#67e8f9" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800">LEADS</text>
+      <text x="354" y="46" fill="#fbbf24" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800">GROW</text>
+    </g>
+  </g>
+
+  <g transform="translate(95 120)">
+    <rect width="220" height="140" rx="30" fill="#081a31" stroke="#38bdf8" stroke-opacity=".46"/>
+    <text x="34" y="58" fill="#bae6fd" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Campaigns</text>
+    <path d="M36 100h42l28-30 34 42 44-62" stroke="url(#orange)" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(890 690)">
+    <rect width="220" height="140" rx="30" fill="#081a31" stroke="#38bdf8" stroke-opacity=".46"/>
+    <text x="34" y="58" fill="#bae6fd" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Growth</text>
+    <path d="M40 102h40V76h38V48h38V24h34" stroke="url(#cyan)" stroke-width="12" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

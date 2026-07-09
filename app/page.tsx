@@ -22,17 +22,17 @@ export default function Home() {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_78%_30%,rgba(14,165,233,0.24),transparent_32rem)]" />
         <div className="container-page grid min-h-[calc(100vh-76px)] items-center gap-12 py-14 lg:grid-cols-[1.05fr_.95fr]">
           <div className="relative z-10">
-            <p className="mb-5 inline-flex rounded-full border border-sky-100 bg-white/80 px-4 py-2 text-sm font-bold text-sky-700">AI Marketing Expert & Consultant</p>
-            <h1 className="max-w-4xl text-4xl font-black leading-tight text-navy md:text-6xl">Transform Your Business Growth With AI-Powered Marketing</h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">I help businesses grow using artificial intelligence, automation, and data-driven marketing strategies.</p>
+            <p className="mb-5 inline-flex rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-2 text-sm font-bold text-sky-100">AI Marketing Expert & Consultant</p>
+            <h1 className="max-w-4xl text-4xl font-black leading-tight text-white md:text-6xl">Build Your Brand. Generate More Leads. Grow with AI</h1>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-sky-100/80">I help businesses grow using artificial intelligence, automation, and data-driven marketing strategies.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/contact">Book a Consultation</ButtonLink>
               <ButtonLink href="/services" variant="secondary">Explore Services</ButtonLink>
             </div>
             <div className="mt-10 grid max-w-xl grid-cols-3 gap-3">
               {["Strategy", "Automation", "Growth"].map((item) => (
-                <div key={item} className="rounded-2xl border border-sky-100 bg-white/70 p-4 text-center">
-                  <p className="text-sm font-bold text-ink">{item}</p>
+                <div key={item} className="rounded-2xl border border-sky-300/20 bg-slate-950/55 p-4 text-center">
+                  <p className="text-sm font-bold text-sky-50">{item}</p>
                 </div>
               ))}
             </div>
@@ -44,7 +44,7 @@ export default function Home() {
       </section>
 
       <AnimatedSection className="section-pad">
-        <div className="container-page grid gap-10 rounded-[2rem] border border-sky-100 bg-white/70 p-8 shadow-sm md:grid-cols-[.8fr_1.2fr] md:p-12">
+        <div className="container-page grid gap-10 rounded-[2rem] border border-sky-400/20 bg-slate-950/70 p-8 shadow-glow backdrop-blur md:grid-cols-[.8fr_1.2fr] md:p-12">
           <SectionHeader eyebrow="About" title="Meet Bibek Bhandari" align="left" />
           <p className="text-lg leading-9 text-slate-600">Bibek Bhandari is the consultant behind {siteConfig.brand}, helping businesses adopt artificial intelligence, automation, and modern marketing strategies to increase visibility, improve customer engagement, and achieve sustainable growth.</p>
         </div>
@@ -127,7 +127,7 @@ export default function Home() {
 
       <section className="section-pad">
         <div className="container-page">
-          <div className="rounded-[2rem] bg-gradient-to-r from-navy via-sky-800 to-sky-500 p-8 text-center text-white shadow-glow md:p-14">
+          <div className="rounded-[2rem] border border-sky-300/20 bg-gradient-to-r from-black via-sky-950 to-sky-700 p-8 text-center text-white shadow-glow md:p-14">
             <h2 className="text-3xl font-black md:text-5xl">Ready to Grow Your Business With AI?</h2>
             <p className="mx-auto mt-5 max-w-2xl text-sky-50">Build a smarter marketing system with strategy, automation, and AI-powered execution.</p>
             <div className="mt-8">
